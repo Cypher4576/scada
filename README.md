@@ -66,3 +66,4 @@ The generated HTML files will be placed in the `docs/` directory.
 
 This example code is provided under the MIT License.
 
+test
